@@ -1,6 +1,6 @@
-# 🚀 Extensions Ecosystem for EspoCRM
+# 🚀 Extensions Ecosystem for [EspoCRM](https://www.espocrm.com/)
 
-A collection of modular extensions designed to provide reusable features, advanced capabilities and specialized components for application development.
+A collection of modular extensions designed to extend [EspoCRM](https://www.espocrm.com/) with reusable features, advanced capabilities and specialized components.
 
 This ecosystem is organized into two categories: **Public Extensions**, available for broader reuse, and **Private Extensions**, which provide specialized functionality and core building blocks for the platform.
 
@@ -8,28 +8,28 @@ This ecosystem is organized into two categories: **Public Extensions**, availabl
 
 ## 🌍 Public Extensions
 
-Public extensions provide reusable features that can be integrated into different applications and environments.
+Public extensions provide reusable features that can be integrated into different EspoCRM environments.
 
 | Extension | Description |
 |---|---|
-| **ext-privacy** | Personal data management and mass data erasure. |
-| **ext-calendar** | Calendar printing, timeline visualization and common availability slot detection. |
-| **ext-compose** | Edit and customize generated PDF/SMS documents before printing. |
-| **ext-office** | Export and print documents to Microsoft Word format. |
+| [**ext-privacy**](https://github.com/hturkoz/ext-privacy) | Personal data management and mass data erasure. |
+| [**ext-calendar**](https://github.com/hturkoz/ext-calendar) | Calendar printing, timeline visualization and common availability slot detection. |
+| [**ext-compose**](https://github.com/hturkoz/ext-compose) | Edit and customize generated PDF/SMS documents before printing. |
+| [**ext-office**](https://github.com/hturkoz/ext-office) | Export and print documents to Microsoft Word format. |
 
 ---
 
 ## 🔒 Private Extensions
 
-Private extensions provide specialized components, frameworks and infrastructure used within the platform ecosystem.
+Private extensions provide specialized components, frameworks and infrastructure used within the EspoCRM ecosystem.
 
 | Extension | Description |
 |---|---|
-| **ext-authentication** | Multi-provider authentication for application users and portal users. LDAP/OIDC/EID |
-| **ext-instruments** | Framework for creating, managing and evaluating psychological, psychometric and biometric assessment instruments, with local LLM integration. |
-| **ext-diagram** | Diagram creation and visualization capabilities. |
-| **ext-fields** | Advanced field types, composite fields and validation mechanisms. |
-| **ext-panels** | Configurable card-based panels, especially designed for integration with ext-instruments. |
+| [**ext-authentication**](https://github.com/hturkoz/ext-authentication) | Multi-provider authentication for application users and portal users (LDAP / OIDC / eID). |
+| [**ext-instruments**](https://github.com/hturkoz/ext-instruments) | Framework for creating, managing and evaluating psychological, psychometric and biometric assessment instruments, with local LLM integration. |
+| [**ext-diagram**](https://github.com/hturkoz/ext-diagram) | Diagram creation and visualization capabilities. |
+| [**ext-fields**](https://github.com/hturkoz/ext-fields) | Advanced field types, composite fields and validation mechanisms. |
+| [**ext-panels**](https://github.com/hturkoz/ext-panels) | Configurable card-based panels, especially designed for integration with ext-instruments. |
 
 ---
 
