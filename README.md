@@ -16,7 +16,7 @@ Public extensions provide reusable features that can be integrated into differen
 |---|---|
 | **ext-privacy** | Personal data management and mass data erasure. |
 | **ext-calendar** | Calendar printing, timeline visualization and common availability slot detection. |
-| **ext-compose** | Edit and customize generated PDF documents before printing. |
+| **ext-compose** | Edit and customize generated PDF/SMS documents before printing. |
 | **ext-office** | Export and print documents to Microsoft Word format. |
 
 ---
