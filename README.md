@@ -28,7 +28,7 @@ Private extensions provide specialized components, frameworks and infrastructure
 | Extension | Description |
 |---|---|
 | **ext-authentication** | Multi-provider authentication for application users and portal users. LDAP/OIDC/EID |
-| **ext-instruments** | Psychological and psychometric assessment framework and evaluation instruments. (Localy LLM Connected) |
+| **ext-instruments** | Psychological and psychometric assessment framework for creating and managing tests and evaluation instruments, with local LLM integration. |
 | **ext-diagram** | Diagram creation and visualization capabilities. |
 | **ext-fields** | Advanced field types, composite fields and validation mechanisms. |
 | **ext-panels** | Configurable card-based panels, especially designed for integration with ext-instruments. |
