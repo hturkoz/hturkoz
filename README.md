@@ -27,7 +27,7 @@ Private extensions provide specialized components, frameworks and infrastructure
 
 | Extension | Description |
 |---|---|
-| **ext-authentication** | Multi-provider authentication for application users and portal users. |
+| **ext-authentication** | Multi-provider authentication for application users and portal users. LDAP/OIDC/EID |
 | **ext-instruments** | Assessment framework, instrument definitions and factory. |
 | **ext-diagram** | Diagram creation and visualization capabilities. |
 | **ext-fields** | Advanced field types, composite fields and validation mechanisms. |
