@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 🚀 Extensions Ecosystem for EspoCRM
 
 A collection of modular extensions designed to provide reusable features, advanced capabilities and specialized components for application development.
