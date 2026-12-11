@@ -25,7 +25,7 @@ Private extensions provide specialized components, frameworks and infrastructure
 
 | Extension | Description |
 |---|---|
-| [**ext-authentication**](https://github.com/hturkoz/ext-authentication) | Multi-provider authentication for application users and portal users (LDAP / OIDC / eID). |
+| [**ext-authentication**](https://github.com/hturkoz/ext-authentication) | Multi-provider authentication for application users and portal users ( LDAP / OIDC / eID and/or EspoCRM ). |
 | [**ext-instruments**](https://github.com/hturkoz/ext-instruments) | Framework for creating, managing and evaluating psychological, psychometric and biometric assessment instruments, with local LLM integration. |
 | [**ext-diagram**](https://github.com/hturkoz/ext-diagram) | Diagram creation and visualization capabilities. |
 | [**ext-fields**](https://github.com/hturkoz/ext-fields) | Advanced field types, composite fields and validation mechanisms. |
