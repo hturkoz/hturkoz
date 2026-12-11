@@ -14,7 +14,7 @@ Public extensions provide reusable features that can be integrated into differen
 |---|---|
 | [**ext-privacy**](https://github.com/hturkoz/ext-privacy) | Personal data management and mass data erasure. |
 | [**ext-calendar**](https://github.com/hturkoz/ext-calendar) | Calendar printing, timeline visualization and common availability slot detection. |
-| [**ext-compose**](https://github.com/hturkoz/ext-compose) | Edit and customize generated PDF/SMS documents before printing. |
+| [**ext-compose**](https://github.com/hturkoz/ext-compose) | Edit and customize generated PDF/SMS documents before printing/sending. |
 | [**ext-office**](https://github.com/hturkoz/ext-office) | Export and print documents to Microsoft Word format. |
 
 ---
