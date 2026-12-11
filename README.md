@@ -1,4 +1,4 @@
-# [EspoCRM](https://www.espocrm.com) Extensions Ecosystem for [EspoCRM](https://www.espocrm.com/)
+# Extensions Ecosystem for [EspoCRM](https://www.espocrm.com/)
 
 A collection of modular extensions designed to extend [EspoCRM](https://www.espocrm.com/) with reusable features, advanced capabilities and specialized components.
 
